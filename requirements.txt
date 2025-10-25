@@ -1,0 +1,11 @@
+PyPDF2
+faiss-cpu
+sentence-transformers
+transformers
+gradio
+flask
+flask-cors
+torch
+transformers
+sentence-transformers
+faiss-cpu
